@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Equipo T0D</title>
+  <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=DM+Sans:wght@300;400;600&display=swap" rel="stylesheet"/>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      min-height: 100vh;
+      background-color: #0a0a0f;
+      background-image:
+        radial-gradient(ellipse 60% 40% at 50% 0%, #1a1a3e 0%, transparent 70%),
+        linear-gradient(180deg, #0a0a0f 0%, #0d0d1a 100%);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-family: 'DM Sans', sans-serif;
+      color: #e0e0ff;
+      padding: 2rem 1rem;
+    }
+
+    /* Grid de fondo */
+    body::before {
+      content: '';
+      position: fixed;
+      inset: 0;
+      background-image:
+        linear-gradient(rgba(80, 80, 200, 0.06) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(80, 80, 200, 0.06) 1px, transparent 1px);
+      background-size: 40px 40px;
+      pointer-events: none;
+    }
+
+    .container {
+      position: relative;
+      text-align: center;
+      max-width: 720px;
+      width: 100%;
+    }
+
+    .badge {
+      display: inline-block;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 0.75rem;
+      letter-spacing: 0.2em;
+      color: #7b7bff;
+      border: 1px solid #2e2e6e;
+      padding: 0.35rem 1rem;
+      border-radius: 100px;
+      margin-bottom: 1.5rem;
+      background: rgba(123, 123, 255, 0.07);
+    }
+
+    .team-name {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: clamp(5rem, 18vw, 9rem);
+      font-weight: 400;
+      line-height: 1;
+      letter-spacing: -0.02em;
+      color: #ffffff;
+      text-shadow:
+        0 0 40px rgba(120, 120, 255, 0.5),
+        0 0 80px rgba(120, 120, 255, 0.2);
+      margin-bottom: 0.5rem;
+    }
+
+    .team-name span {
+      color: #7b7bff;
+    }
+
+    .subtitle {
+      font-size: 0.9rem;
+      color: #5a5a8a;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      margin-bottom: 3.5rem;
+      font-weight: 300;
+    }
+
+    /* Línea decorativa */
+    .divider {
+      width: 60px;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #7b7bff, transparent);
+      margin: 0 auto 3rem;
+    }
+
+    .members-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 1rem;
+      max-width: 560px;
+      margin: 0 auto;
+    }
+
+    .member-card {
+      position: relative;
+      background: rgba(255, 255, 255, 0.03);
+      border: 0.5px solid rgba(123, 123, 255, 0.2);
+      border-radius: 12px;
+      padding: 1.5rem 1.25rem;
+      text-align: left;
+      transition: border-color 0.3s, background 0.3s;
+      overflow: hidden;
+    }
+
+    .member-card::before {
+      content: '';
+      position: absolute;
+      top: 0; left: 0; right: 0;
+      height: 1px;
+      background: linear-gradient(90deg, transparent, rgba(123,123,255,0.5), transparent);
+      opacity: 0;
+      transition: opacity 0.3s;
+    }
+
+    .member-card:hover {
+      border-color: rgba(123, 123, 255, 0.5);
+      background: rgba(123, 123, 255, 0.06);
+    }
+
+    .member-card:hover::before {
+      opacity: 1;
+    }
+
+    .member-number {
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 0.7rem;
+      color: #3a3a7a;
+      letter-spacing: 0.1em;
+      margin-bottom: 0.75rem;
+    }
+
+    .member-avatar {
+      width: 40px;
+      height: 40px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #2e2e6e, #4a4aaa);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 0.85rem;
+      color: #b0b0ff;
+      margin-bottom: 0.75rem;
+      border: 1px solid rgba(123,123,255,0.3);
+    }
+
+    .member-name {
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: #d0d0ff;
+      letter-spacing: 0.02em;
+    }
+
+    .footer {
+      margin-top: 3rem;
+      font-family: 'Share Tech Mono', monospace;
+      font-size: 0.7rem;
+      color: #2e2e5e;
+      letter-spacing: 0.12em;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="badge">EQUIPO &mdash; TEAM</div>
+
+    <div class="team-name">T<span>0</span>D</div>
+    <p class="subtitle">Integrantes del equipo</p>
+
+    <div class="divider"></div>
+
+    <div class="members-grid">
+
+      <div class="member-card">
+        <div class="member-number">01 / MEMBER</div>
+        <div class="member-avatar">AB</div>
+        <div class="member-name">Abraham</div>
+      </div>
+
+      <div class="member-card">
+        <div class="member-number">02 / MEMBER</div>
+        <div class="member-avatar">ER</div>
+        <div class="member-name">Erick</div>
+      </div>
+
+      <div class="member-card">
+        <div class="member-number">03 / MEMBER</div>
+        <div class="member-avatar">BR</div>
+        <div class="member-name">Brissa</div>
+      </div>
+
+      <div class="member-card">
+        <div class="member-number">04 / MEMBER</div>
+        <div class="member-avatar">JV</div>
+        <div class="member-name">Javier</div>
+      </div>
+
+    </div>
+
+    <p class="footer">T0D &nbsp;&bull;&nbsp; 2026</p>
+  </div>
+</body>
+</html>
